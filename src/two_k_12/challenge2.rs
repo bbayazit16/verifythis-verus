@@ -97,7 +97,6 @@ proof fn f_ensures(k: nat)
     decreases k,
 {
     admit();
-
     // It's derived from min_spec_ensures, but this cuases resource limit errors:
     // min_spec_ensures(k);
 }

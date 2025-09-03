@@ -1,2 +1,8 @@
 /target
 .DS_STORE
+
+# THESE ARE FOR DEBUGGING / FINDING BUGS
+*.txt
+*.py
+*.dfy
+*.t
